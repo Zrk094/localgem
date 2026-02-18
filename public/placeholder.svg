@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0F172A"/>
+  <circle cx="320" cy="180" r="72" fill="#164E63"/>
+  <path d="M320 128L352 192H288L320 128Z" fill="#22D3EE"/>
+  <text x="50%" y="85%" text-anchor="middle" fill="#CBD5E1" font-family="Arial" font-size="28">Local Gem</text>
+</svg>
